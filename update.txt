@@ -1,7 +1,7 @@
-HZGCM2vzseG5N83sI1cR1zK53/vkP1B6XMxN+rgm6NhGkHjLb5zw8AZkK874BpCaReu3Bfltq7YzIqPOvds7eEKeSqvRpaBGAYpJUMOHXOPqs2wUeUq411nqxIsCxpJe0Mul+q9uQ97h9Jcty9HEECyOAEpHqlQUeD6M20oEeXGUbQa0cKmsaEYuEoWLGttXXGdw1OYPPa2rDTl85dHAdbEqcWsn6pcqKV35kDDqr5QtMHINfv4ev4/pgSnwzGuY0RnwTAy5c9OtnbhoH0DA2TMVSgNDE/9zhXEeQ88JPy1AXKimtZjQnGI02fWwB76TL8qeM9lZOSlQiZ0eM0YMRrHAxsr6zYkSVVeDX9k0Vi1mF8/zqGShYbOQNF5JRSxPmrs+5rQF+OG4B5XxdolKlpRVqHyHdSulG+C+WmvjN7gF5s/biJp7DbTW8xoIoMrikt89MG+9xgaQlP8KLrTVroJ5C0nP/GQYZUldkL3Flhf5f270WAcUMTyzkDfQkcQj
+fNpulXji0y2IH4MU4H9Ly9Fk/d3RvC3ph333QNB5l+cKuipGID3HO9QnXj3/UToKY/LfrqkchK2fSqDGQJv1sX3V6zH64zAdWJxjugmCXzF55qUkRHjOn4VvKwd5jvJqbPT04L3T0rMToTyvq7NSmhrQ+CVEgGr1SeZrkaWk3sgQ3mU5SNeKSbYR0bDIkY9GX4iheVrVWK3SytiqL0yFabiiPDVqdYxY4A/0C3tcak7linsh88f/d6CPJmiE7TEerGJBlwOnISiNjXOzDiyIc7IHL7G+FndzJxG4tUAQ8gnBAM3IVuEjeMG9RnxbPVL/bYxqphbyaC4SlSaLe45klu3wx8gmMQldefmGSwpwO574Ujq7N2Q1jDHyyWdkPUSXgfTZ0UqX7UgEwCucaj9a14f3J4KP2l6Scf4XQfjLZwiajchfVObsTxF3sjkE+DSElyCsSSBby7SbSEN5uxAwKpVM+wSCaymM5Jlctpspi41oXJwT+luBm2elqFg5ySdZ
 {
-  "version": "1.1.4",
-  "url": "https://github.com/staboola/lesson-assist-releases/releases/download/v1.1.4/lesson-assist-setup.exe",
-  "sha256": "2ef14f0fee16913ebde7a4b5b4f3695582825c52acb1a073afbad2fd819ff1f0",
-  "changes": "A cleaner lesson tab, a modern window to choose a worksheet, and a new menu for the icon beside the clock. Tools outside your plan are now grey."
+  "version": "1.1.5",
+  "url": "https://github.com/staboola/lesson-assist-releases/releases/download/v1.1.5/lesson-assist-setup.exe",
+  "sha256": "5d0513b2b356e1795601bb935d84a2fbb9aa77161c113cc91473fdb8737251a3",
+  "changes": "Updates now install by themselves. The installer has a new look, and the lesson tab shows its shortcut keys."
 }
