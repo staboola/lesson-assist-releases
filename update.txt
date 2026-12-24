@@ -1,7 +1,7 @@
-fNpulXji0y2IH4MU4H9Ly9Fk/d3RvC3ph333QNB5l+cKuipGID3HO9QnXj3/UToKY/LfrqkchK2fSqDGQJv1sX3V6zH64zAdWJxjugmCXzF55qUkRHjOn4VvKwd5jvJqbPT04L3T0rMToTyvq7NSmhrQ+CVEgGr1SeZrkaWk3sgQ3mU5SNeKSbYR0bDIkY9GX4iheVrVWK3SytiqL0yFabiiPDVqdYxY4A/0C3tcak7linsh88f/d6CPJmiE7TEerGJBlwOnISiNjXOzDiyIc7IHL7G+FndzJxG4tUAQ8gnBAM3IVuEjeMG9RnxbPVL/bYxqphbyaC4SlSaLe45klu3wx8gmMQldefmGSwpwO574Ujq7N2Q1jDHyyWdkPUSXgfTZ0UqX7UgEwCucaj9a14f3J4KP2l6Scf4XQfjLZwiajchfVObsTxF3sjkE+DSElyCsSSBby7SbSEN5uxAwKpVM+wSCaymM5Jlctpspi41oXJwT+luBm2elqFg5ySdZ
+h4VGrlcSiogYBroDtG2k0MKqsq4DrsPwS8JGJkWHtvUoU9hr7AKjLCY23u7VY5wW6O6Qz58fl3/oD/owPgfbOYZHIK7dVk1hpZRieiBjMkTwnz+I3UZMnSIZkxepqDIAdg2KU0ABvHoR0AgPKsksHQgMtzVY4Ts/AVUm4eC2GHoS29gaRYOce/XATCZWijOO4+Wrky91b/ezxuuJNjzngXHVxVdTmhp7TS8Fgp7Zmsf+R/zRvf0cPRbUplwYwqmXPJceaowCmjjfXto/pSnllAELSg/NW2t5ef5/JC7kfLR0XWhnjZjGxMXUKLUQcn9gaVf++jq9b2KOwBpibtOh2hKHWHDc3TqLS2oNizOG7mdbdTr+6GSf8vETiuUevyI/0/UI8n0IXmpRcRE0n73Hasjt0aqOZ+Eesczp3Ref7eRK7g9umKuG/gsft6NGUEQVUVbMz2gm9FbKtv5vowMBdTLn9WljAW0qvNb45sJDINUJnw34ukPmn2+HIVVFG0g5
 {
-  "version": "1.1.5",
-  "url": "https://github.com/staboola/lesson-assist-releases/releases/download/v1.1.5/lesson-assist-setup.exe",
-  "sha256": "5d0513b2b356e1795601bb935d84a2fbb9aa77161c113cc91473fdb8737251a3",
-  "changes": "Updates now install by themselves. The installer has a new look, and the lesson tab shows its shortcut keys."
+  "version": "1.1.6",
+  "url": "https://github.com/staboola/lesson-assist-releases/releases/download/v1.1.6/lesson-assist-setup.exe",
+  "sha256": "29e03ed5665553c41d29e1b615ca8906e1701d8e33a551a18c4441a53f3a8525",
+  "changes": "Before a lesson, the app asks for the year, exam board and subject. New: a question grade, examiner mode, exam time and better speech models on Pro and Ultra, and a wrong answer finder on Ultra. Breaks have their own screen. The app also hears your student in Google Meet and Teams."
 }
