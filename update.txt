@@ -1,7 +1,7 @@
-DoW4bR8Rg3FzlJWxwNJo6BgK6FR4lA6U/7lPFfsqclQ/uWVMCSWB95Pe9LwnYoYTrlb633aSmAlyzVTrtoKOQ3GLvztO9Vwv0oIL/hc7NZL2JydIxvpkGnWFJ/dNvh7q8QE9LepVCrVuLhQQnlJH7Ecp393EZz6+f7IPGJUqhzKCow2D7xtvk09nhyjt2mKsQ+aWtICWTrSf5pp7Phw/aciiASH8sM7ufJzG+u20YxLWRU5Lpq2qSuydBYL7+eobvTCN9jRJnm46hmBXbu1dLHsDF6qKXDvfcI/3Q58PxP6J2MsonHpwB9g9oxT52dmjXCkX0gSA0J/seHXw8tRZ+kGtyISqTtu5fk3g+Q4hyMrbeRV/u79eS4Z1svA5zHT6FwEhvCH9D7346sxWmorALJkw0Fr52X1bZPoJCS2DBFQeUh+ZIudvzHiWx0JNGdgLX6D5LCnCQcoJ+5P2Vau5Q6QBdxMP0wuOZlr2rRRKVbaxwhKqNNsmlWtRDOUJsp/d
+vlhHxPhAPFY48VL33B+NQ8yhTZ/jjzqxooPRVVnjc9peqTYD/wxNo8u+cDTM+D9vZeVjVxFTnJ3ci5aa9uXSj8YuP9FaYYTgd3AqZ/QTMHNjjHFNQiJ/MkIORluBqMgCWHOXb4xD/9Jwx3GjRpOrkVvqHkvYDPCXd3+9z2IFt0bYpOPsgYwENNW212JL0N6PjW1vh+CrvJylYIT9OjgnrFNIc9YBha6seR9YOaUrGk16asz7qSrPsaaDcAWpKWKOaFpV9v7YJj5bqLgB+4O6nLnkeajDY/EiZw0dXpInX8SgaEtI32WOd0qdueBSvUI8SqY98Q0Pyq+Dhk3ZazI3BY8t8IRFD1YB+oZOUzWrD9Qi8i1UYTDXLsD9DNF4g7NY6o9ztoxyhVDSpdCtQozjwJBQr4StVg9t9MNxUwQikUP8LKGghUyaESNq0RryzEjHjOFGv+eOcK3w4EscwqZMoLn0xWm9JTGA1pM13P+gVm7PCJQRfsTrOWkUZFuUn3Zl
 {
-  "version": "1.1.7",
-  "url": "https://github.com/staboola/lesson-assist-releases/releases/download/v1.1.7/lesson-assist-setup.exe",
-  "sha256": "a5dbe6737f7af66e281138475ab2aab97432c62dcd1f357e4dedb3c6bd5d478c",
-  "changes": "Answers now open above the lesson tab in a calm black box that you can move. Live mode speaks in a small island at the top of the screen and points out the issue. New: a page to check your screen share, signs for the time left and for a quiet student, and simpler settings. Shortcuts now work only during a lesson. More than 200 faults are corrected."
+  "version": "1.1.8",
+  "url": "https://github.com/staboola/lesson-assist-releases/releases/download/v1.1.8/lesson-assist-setup.exe",
+  "sha256": "6e6fe4f43ae18265d2ef5357ea0276f7a9bd0ef81516de8e47462f4703d8af71",
+  "changes": "Corrections and improvements in the whole app. Lesson boxes are calmer and easier to read, live mode is more reliable, and new tutors get a better start."
 }
