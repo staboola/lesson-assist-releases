@@ -1,7 +1,7 @@
-vlhHxPhAPFY48VL33B+NQ8yhTZ/jjzqxooPRVVnjc9peqTYD/wxNo8u+cDTM+D9vZeVjVxFTnJ3ci5aa9uXSj8YuP9FaYYTgd3AqZ/QTMHNjjHFNQiJ/MkIORluBqMgCWHOXb4xD/9Jwx3GjRpOrkVvqHkvYDPCXd3+9z2IFt0bYpOPsgYwENNW212JL0N6PjW1vh+CrvJylYIT9OjgnrFNIc9YBha6seR9YOaUrGk16asz7qSrPsaaDcAWpKWKOaFpV9v7YJj5bqLgB+4O6nLnkeajDY/EiZw0dXpInX8SgaEtI32WOd0qdueBSvUI8SqY98Q0Pyq+Dhk3ZazI3BY8t8IRFD1YB+oZOUzWrD9Qi8i1UYTDXLsD9DNF4g7NY6o9ztoxyhVDSpdCtQozjwJBQr4StVg9t9MNxUwQikUP8LKGghUyaESNq0RryzEjHjOFGv+eOcK3w4EscwqZMoLn0xWm9JTGA1pM13P+gVm7PCJQRfsTrOWkUZFuUn3Zl
+XkSTua4ujA9WFu2WBM6/hpa4Feo/nh/WBozehxTdgvqvTpViy9nr1fxHoIGSJIftFdQtCycxLeYM8InOUxaaHhNWQQwlBFJm+EOxl6NCo8VB4J+6V6h4Lqr18cDItADV+zxRB3+De6APboHcd+W5iICtNPsBu7rExOOY9i86rjI80gqKv2Y+mut0SyYAxRVQFU7pOo8ik4ip6SIlFXH1NFbCtTe0+Kf0R+1EQnukdObg8oY7sq3T9B3o2lHJ8dqRarEYXo5+KvuDsZfaFqr6rFLczmMS40S590q9PHl0amJOx07hS/gka5po3sQxt9bY/5nGYhYvWnYjTqSQtra/sTl9KV1c3MvdWhZaEp3bHWtr0jYWEE2KDyMz65G19ZKAwy+Ivi9C5dUdtR5m7GjVioGEDlTZbq4Z65+TNL4FaB+rTJSmcOqmyOrEtOQJmv6L92my10R7GIIxCOCAMJ0t9KmX0w/lvpDNPCRw8kxcAHg1niwFVMH21H6wItoJR0R8
 {
-  "version": "1.1.8",
-  "url": "https://github.com/staboola/lesson-assist-releases/releases/download/v1.1.8/lesson-assist-setup.exe",
-  "sha256": "6e6fe4f43ae18265d2ef5357ea0276f7a9bd0ef81516de8e47462f4703d8af71",
-  "changes": "Corrections and improvements in the whole app. Lesson boxes are calmer and easier to read, live mode is more reliable, and new tutors get a better start."
+    "version":  "1.1.10",
+    "url":  "https://github.com/staboola/lesson-assist-releases/releases/download/v1.1.10/lesson-assist-setup.exe",
+    "sha256":  "7230ec66e86643c509c8d64834ebfd5fa2b40b8d1c0733ff1eae0dabf6e70ab3",
+    "changes":  "Lesson Assist has a new opening screen. Live mode is calmer: it speaks less often, on purpose. Speech to text is better. Settings, General has a new Advanced part, where you can choose the microphone and the speech model. The pages have a clearer layout, and many small faults are corrected."
 }
